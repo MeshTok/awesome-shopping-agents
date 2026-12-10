@@ -26,6 +26,7 @@ A curated list of open-source AI agents that browse, compare and shop — plus t
 
 - [BayDeep](https://github.com/MeshTok/baydeep) — hosted MCP + REST gateway: 7,000+ AliExpress products and flight fares as tools; free tier, keyless search, attributed buy links. ([docs](https://baydeep.com/docs/))
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — general browser tools (see above) usable as a shopping layer.
+- [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) — read-only MCP server for the ZeroAi (zeroai.si) AI membership & CDK store: search products, check stock, and get purchase links; it never places orders or takes payment. Subscription warranty included, with after-sales support for account bans.
 
 ## Build your own
 
