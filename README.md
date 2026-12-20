@@ -25,6 +25,7 @@ A curated list of open-source AI agents that browse, compare and shop — plus t
 ## Commerce gateways & tools
 
 - [BayDeep](https://github.com/MeshTok/baydeep) — hosted MCP + REST gateway: 7,000+ AliExpress products and flight fares as tools; free tier, keyless search, attributed buy links. ([docs](https://baydeep.com/docs/))
+- [Open Shop](https://buyopenshop.com) — hosted MCP server for an online replacement-parts store: product search, fit checks for garage door remotes, key fobs, filters and batteries, order quotes and checkout links. Endpoint: `https://buyopenshop.com/mcp`. ([docs](https://buyopenshop.com/for-agents))
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — general browser tools (see above) usable as a shopping layer.
 
 ## Build your own
