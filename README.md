@@ -26,6 +26,7 @@ A curated list of open-source AI agents that browse, compare and shop — plus t
 
 - [BayDeep](https://github.com/MeshTok/baydeep) — hosted MCP + REST gateway: 7,000+ AliExpress products and flight fares as tools; free tier, keyless search, attributed buy links. ([docs](https://baydeep.com/docs/))
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) — general browser tools (see above) usable as a shopping layer.
+- [Agent Commerce Guard tutorial](https://fxjim.github.io/agent-commerce-guard/developers/terms/) — compare a seller’s return window with the buyer’s minimum and count mock checkout calls in a browser or Node.
 
 ## Build your own
 
